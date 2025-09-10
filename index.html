@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kalapatra Miniature Series – 3D Printing & Dioramas</title>
+  <meta name="description" content="3D printer training, miniature model making, and STL-ready dioramas by Kalapatra." />
+  <style>
+    :root{--bg:#0f0f12;--fg:#f5f5f7;--muted:#b8b8c2;--acc:#6ee7ff;--card:#17171c}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,Segoe UI,Roboto,Helvetica,Arial}
+    a{color:var(--acc);text-decoration:none} img{max-width:100%;display:block;border-radius:12px}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:12px 0}
+    nav a{margin:0 10px;color:var(--muted)} nav a:hover{color:var(--fg)}
+    .hero{display:grid;grid-template-columns:1.1fr 0.9fr;gap:28px;align-items:center;padding:40px 0}
+    .badge{display:inline-block;background:linear-gradient(90deg,#3b82f6,#06b6d4);padding:6px 10px;border-radius:999px;font-size:12px;color:white}
+    h1{font-size:40px;line-height:1.15;margin:10px 0 12px} p.lead{color:var(--muted);font-size:18px}
+    .cta{display:flex;gap:12px;margin-top:18px}
+    .btn{padding:12px 16px;border-radius:10px;border:1px solid #2a2a32;background:#1c1c22;color:var(--fg);font-weight:600}
+    .btn.primary{background:linear-gradient(90deg,#2563eb,#06b6d4);border:none}
+    section{margin:56px 0}
+    .grid{display:grid;gap:18px}
+    .grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .card{background:var(--card);padding:16px;border:1px solid #222228;border-radius:16px}
+    .kicker{color:var(--muted);text-transform:uppercase;font-size:12px;letter-spacing:.12em}
+    .title{font-size:22px;margin:6px 0 8px}
+    footer{color:var(--muted);border-top:1px solid #222228;padding:28px 0;margin-top:60px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr} h1{font-size:34px}}
+    .tag{display:inline-block;border:1px solid #2a2a32;border-radius:999px;padding:4px 10px;font-size:12px;color:var(--muted);margin-right:8px}
+    .list{display:grid;gap:10px;margin:12px 0}
+    .contact{display:grid;gap:12px;max-width:520px}
+    input,textarea{width:100%;background:#111115;border:1px solid #24242c;border-radius:10px;padding:12px;color:var(--fg)}
+    .logo{font-weight:800;letter-spacing:.5px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">Kalapatra</div>
+      <nav>
+        <a href="#work">Portfolio</a>
+        <a href="#training">Workshops</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="badge">Miniature Models • 3D Printer Training</span>
+        <h1>Precision Miniatures & STL-Ready Dioramas</h1>
+        <p class="lead">I’m MR. AMOL KUMBHARE—3D printer trainer and miniature model maker. I build culturally rich Indian vehicles, dioramas, and collectible figures with strict blueprint fidelity—optimized for resin printing.</p>
+        <div class="cta">
+          <a class="btn primary" href="#training">Book Training</a>
+          <a class="btn" href="#work">See Portfolio</a>
+        </div>
+        <div style="margin-top:14px">
+          <span class="tag">STL-Ready</span>
+          <span class="tag">Resin Printing</span>
+          <span class="tag">Indian Vehicles</span>
+          <span class="tag">Dioramas</span>
+        </div>
+      </div>
+      <div>
+        <img src="HERO_IMAGE.jpg" alt="Kalapatra miniature models hero image (replace with your photo)">
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="kicker">Portfolio</div>
+      <h2 class="title">Selected Work</h2>
+      <div class="grid cols-3">
+        <div class="card"><img src="GALLERY1.jpg" alt=""><div class="kicker">Vehicle</div><div class="title">Tata/Shaktiman Military Truck (1:35)</div></div>
+        <div class="card"><img src="GALLERY2.jpg" alt=""><div class="kicker">Aircraft</div><div class="title">CH-47F(I) Chinook – IAF Livery</div></div>
+        <div class="card"><img src="GALLERY3.jpg" alt=""><div class="kicker">Diorama</div><div class="title">Pawankhind Battle Scene (STL-Ready)</div></div>
+      </div>
+    </section>
+
+    <section id="training">
+      <div class="kicker">Workshops</div>
+      <h2 class="title">3D Printer Training</h2>
+      <p class="lead">Hands-on resin printing workshops covering slicing, supports, STL validation (watertight, hollow 2–3 mm), and post-processing. Ideal for collectors, hobbyists, and studios.</p>
+      <div class="list">
+        <div class="card">
+          <div class="title">Starter Session</div>
+          <p>Printer setup, materials, safety, slicing basics, successful first print. Duration flexible. <strong>₹ PRICE</strong></p>
+        </div>
+        <div class="card">
+          <div class="title">Pro STL Workflow</div>
+          <p>Strict blueprint fidelity, modular separation, Hunyuan 3D 2.5 friendly inputs, mesh repair, supports, and finishing. <strong>₹ PRICE</strong></p>
+        </div>
+      </div>
+      <a class="btn primary" href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    </section>
+
+    <section id="about">
+      <div class="kicker">About</div>
+      <h2 class="title">Kalapatra Miniature Series</h2>
+      <p>I create historically accurate Indian vehicles, Pixar-realism figures, and cultural dioramas. Every model follows a strict STL pipeline—watertight, manifold, hollow shell, and modular parts—so you can print reliably.</p>
+      <p><strong>Follow:</strong> <a href="https://instagram.com/Kalapatra" target="_blank" rel="noopener">@Kalapatra</a></p>
+    </section>
+
+    <section id="contact">
+      <div class="kicker">Contact</div>
+      <h2 class="title">Get in Touch</h2>
+      <form class="contact" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Your email" required />
+        <textarea name="message" rows="4" placeholder="Tell me about your project or training needs…" required></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+      <p style="color:var(--muted);margin-top:10px">Prefer WhatsApp? <a href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener">Message me</a></p>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Kalapatra • All rights reserved • <a href="#">Privacy</a>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
